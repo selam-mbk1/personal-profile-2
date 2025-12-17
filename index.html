@@ -1,50 +1,52 @@
 <!DOCTYPE html>
-<html></html>
+<html >
 <head>
+    <meta charset="UTF-8">
     <title>Selamawit Basaznew</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+<!-- HEADER -->
 <header class="hero">
     <h1>Selamawit Basaznew</h1>
-    <p>Software Engineering Student</p>
+    <p class="title">Software Engineering Student</p>
 
     <nav>
         <a href="#about">About</a>
-        <a href="#portfolio">Portfolio</a>
+        <a href="#skills">Skills</a>
         <a href="#contact">Contact</a>
     </nav>
 </header>
 
-<!-- About -->
-<section id="about" class="card">
+<!-- PROFILE SECTION (FLEXBOX) -->
+<section id="about" class="profile">
     <img src="images/profile.jpg" alt="Profile photo">
 
-    <h2>About Me</h2>
-    <p>
-        I am a Software Engineering student at Adama Science and Technology University.
-        I am passionate about web development, problem solving, and building
-        meaningful technology-based solutions.
-    </p>
-</section>
-
-<!-- PORTFOLIO -->
-<section id="portfolio" class="card">
-    <h2>Portfolio</h2>
-
-    <div class="projects">
-        <div class="project">Task manager webapp (Django Project)</div>
-        <div class="project">CareLink App Prototype (UI/UX Design)</div>
-        <div class="project">Logistics and Supply Chain Management System(Database Project)</div>
-        <div class="project">Python Graphics Project</div>
-        <div class="project">Hand-Painted Art</div>
-        <div class="project">Other Projectes</div>
+    <div class="bio">
+        <h2>About Me</h2>
+        <p>
+            I am a Software Engineering student at Adama Science and Technology University.
+            I enjoy web development, problem solving, and building meaningful
+            technology-based solutions.
+        </p>
     </div>
 </section>
 
-<!--  CONTACT -->
-<section id="contact" class="card">
+<!-- SKILLS SECTION (GRID) -->
+<section id="skills" class="skills">
+    <h2>Skills & Interests</h2>
+
+    <div class="skills-grid">
+        <div class="skill">HTML & CSS</div>
+        <div class="skill">Java Programming</div>
+        <div class="skill">Database Systems</div>
+        <div class="skill">Problem Solving</div>
+    </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section id="contact" class="contact">
     <h2>Contact Me</h2>
 
     <form onsubmit="showAlert()">
